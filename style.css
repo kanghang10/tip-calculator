@@ -1,0 +1,59 @@
+body {
+    margin: auto;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(244, 244, 244);
+}
+
+main {
+    border-radius: 12px;
+    background-color: white;
+    width: 600px;
+    padding: 24px;
+    row-gap: 24px;
+}
+
+
+main .title-section header {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+main .input-section input {
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin: 10px 0;
+    width: 100%;
+}
+
+main .input-section input:focus {
+    outline: none;
+}
+
+main .result-section button {
+    padding: 16px;
+    width: 100%;
+    font-size: 16px;
+    border: none;
+    color: white;
+    background-color: blueviolet;
+}
+
+main .result-section p {
+    font-size: 18px;
+    font-weight: bold;
+    display: inline;
+    margin-right: 4px;
+}
+
+main .result-section span {
+    font-size: 24px;
+    font-weight: bold;
+}
+
